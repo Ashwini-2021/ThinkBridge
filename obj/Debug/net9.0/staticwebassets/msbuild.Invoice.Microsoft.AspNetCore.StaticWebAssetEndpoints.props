@@ -1,0 +1,40 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/Invoice/index.d1tu09jwv8.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"d1tu09jwv8"},{"Name":"integrity","Value":"sha256-geIaBiGTMIJO\u002BEhLXmFjQ/lAEoJNzHiw5MNcoICBaok="},{"Name":"label","Value":"_content/Invoice/index.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"301"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022geIaBiGTMIJO\u002BEhLXmFjQ/lAEoJNzHiw5MNcoICBaok=\u0022"},{"Name":"Last-Modified","Value":"Sat, 14 Mar 2026 08:50:02 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Invoice/index.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-geIaBiGTMIJO\u002BEhLXmFjQ/lAEoJNzHiw5MNcoICBaok="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"301"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022geIaBiGTMIJO\u002BEhLXmFjQ/lAEoJNzHiw5MNcoICBaok=\u0022"},{"Name":"Last-Modified","Value":"Sat, 14 Mar 2026 08:50:02 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Invoice/script.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\script.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-VjozNeuN6m0OhPQZYaciQhQ4PAIIpJSJzE\u002BOTvAuLyg="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"486"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022VjozNeuN6m0OhPQZYaciQhQ4PAIIpJSJzE\u002BOTvAuLyg=\u0022"},{"Name":"Last-Modified","Value":"Sat, 14 Mar 2026 09:03:23 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Invoice/script.ue44n1b2uq.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\script.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"ue44n1b2uq"},{"Name":"integrity","Value":"sha256-VjozNeuN6m0OhPQZYaciQhQ4PAIIpJSJzE\u002BOTvAuLyg="},{"Name":"label","Value":"_content/Invoice/script.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"486"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022VjozNeuN6m0OhPQZYaciQhQ4PAIIpJSJzE\u002BOTvAuLyg=\u0022"},{"Name":"Last-Modified","Value":"Sat, 14 Mar 2026 09:03:23 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Invoice/styles.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\styles.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-ypSbCc9mJScO98T2L1b7tdDosngazg2kR\u002B1PEfxFrGw="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"262"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022ypSbCc9mJScO98T2L1b7tdDosngazg2kR\u002B1PEfxFrGw=\u0022"},{"Name":"Last-Modified","Value":"Sat, 14 Mar 2026 08:53:02 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Invoice/styles.m1pc71k9vy.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\styles.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"m1pc71k9vy"},{"Name":"integrity","Value":"sha256-ypSbCc9mJScO98T2L1b7tdDosngazg2kR\u002B1PEfxFrGw="},{"Name":"label","Value":"_content/Invoice/styles.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"262"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022ypSbCc9mJScO98T2L1b7tdDosngazg2kR\u002B1PEfxFrGw=\u0022"},{"Name":"Last-Modified","Value":"Sat, 14 Mar 2026 08:53:02 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>
